@@ -1,0 +1,1 @@
+start .\bin\plutonium-bootstrapper-win32.exe t6mp "C:\Games\Black Ops 2 - Multiplayer" -lan +name "Play77"

@@ -1,0 +1,1 @@
+start .\bin\plutonium-bootstrapper-win32.exe t5sp "C:\Games\Call of Duty - Black Ops" -lan +name "Play77"

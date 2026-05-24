@@ -1,0 +1,1 @@
+start .\bin\plutonium-bootstrapper-win32.exe iw5mp "C:\Games\Call of Duty - Modern Warfare 3" -lan +name "Play77"

@@ -1,0 +1,1 @@
+start .\bin\plutonium-bootstrapper-win32.exe t4sp "C:\Games\Call Of Duty - World At War" -lan +name "Play77"
